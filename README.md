@@ -175,7 +175,7 @@ Redis의 빠른 데이터 액세스는 JWT 검증 과정을 빠르게 만들어 
   <tbody>
     <tr>
       <td align="center">
-        <a href="https://github.com/window-ook">
+        <a href="https://github.com/faielden">
           <img src="https://avatars.githubusercontent.com/u/112608822?v=4" width="100px;" alt="" style='border-radius:50%'/><br />
           <sub>
             <b>이창욱</b>
